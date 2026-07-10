@@ -1,0 +1,41 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Datasets (Crucial: do not commit raw data)
+data/
+
+# Model Weights
+models/
+*.pt
+*.pth
+*.pth.tar
+
+# Generated Reports & Results
+eval_reports/
+explainability_results/
+dataset_analysis.log
+*.log
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp files and Office documents (Tránh push nhầm báo cáo Word nặng lên Git)
+*.docx
+*.pdf
+~$*.docx
+*.tmp
+~*.tmp
