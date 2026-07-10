@@ -8,7 +8,7 @@ Bài toán nhận diện thuộc tính người (PAR) là một bài toán Multi
 Dự án này sử dụng:
 - **Dataset:** PA-100K (100,000 ảnh người đi bộ từ camera giám sát ngoài trời).
 - **Mô hình Base:** Baseline_GhostNet (Nhẹ, tối ưu hóa cho Edge AI).
-- **Phương pháp Cân bằng dữ liệu:** FRDL (Feature Re-sampled Decoupled Learning) được áp dụng để giải quyết vấn đề cực kỳ mất cân bằng của các nhãn thiểu số (minority attributes).
+- **Phương pháp Cân bằng dữ liệu:** FRDL (Feature Re-sampled Decoupled Learning)+Weight BCE được áp dụng để giải quyết vấn đề cực kỳ mất cân bằng của các nhãn thiểu số (minority attributes).
 
 ## 2. Cấu trúc Thư mục (Directory Structure)
 
